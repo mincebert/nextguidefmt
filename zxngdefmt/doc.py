@@ -441,7 +441,7 @@ class GuideDoc(object):
                 output.append('@' + ('-' * (line_maxlen - 1)))
             else:
                 node_banner = "---[ " + node.name + " ]"
-                node_banner += '-' * (line_maxlen - len(node_banner) - 1)
+                node_banner += '-' * (line_maxlen - len(node_banner))
 
                 output.extend(['', node_banner, ''])
 
