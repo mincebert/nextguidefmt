@@ -54,6 +54,9 @@ setup(
     keywords='specnext nextguide',
     packages=find_packages(exclude=['contrib', 'docs', 'tests']),
 
+    # Temporarily require the replacement PyPi package
+    install_requires=["nextguidefmt"],
+
     # List additional URLs
     project_urls={
         'Bug Reports': 'https://github.com/mincebert/zxngdefmt/issues',
