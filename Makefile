@@ -1,15 +1,15 @@
-all: zxngdefmt
+all: nextguidefmt
 
-.PHONY: remake zxngdefmt upload clean
+.PHONY: remake nextguidefmt upload clean
 
 
 remake: clean all
 
-zxngdefmt:
+nextguidefmt:
 	python3 -m build
 
 upload:
 	python3 -m twine upload dist/*
 
 clean:
-	rm -rf build dist zxngdefmt.egg-info
+	rm -rf build dist nextguidefmt.egg-info

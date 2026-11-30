@@ -1,4 +1,4 @@
-# zxngdefmt/index.py
+# nextguidefmt/index.py
 
 # Classes for managing links between documents and indices.
 

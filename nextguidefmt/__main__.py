@@ -17,7 +17,7 @@ parser = argparse.ArgumentParser(
     # override the program name as running this as a __main__ inside a
     # module directory will use '__main__' by default - this name isn't
     # necessarily correct, but it looks better than that
-    prog="zxngdefmt",
+    prog="nextguidefmt",
 
     # we want the epilog help output to be printed as it and not
     # reformatted or line wrapped

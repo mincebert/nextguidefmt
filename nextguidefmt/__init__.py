@@ -1,4 +1,4 @@
-# zxngdefmt/__init__
+# nextguidefmt/__init__
 
 
 from .doc import GuideDoc
@@ -8,7 +8,7 @@ from .set import GuideSet, CONSISTENT_DOC_CMDS
 
 
 
-__version__ = "1.3.2"
+__version__ = "2.0.0"
 
 
 

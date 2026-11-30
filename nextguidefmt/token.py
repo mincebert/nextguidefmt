@@ -1,4 +1,4 @@
-# zxngdefmt/token.py
+# nextguidefmt/token.py
 
 # Tokens are pieces of text in a NextGuide document and can be literal
 # text or commands.

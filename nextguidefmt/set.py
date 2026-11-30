@@ -1,4 +1,4 @@
-# zxngdefmt/set.py
+# nextguidefmt/set.py
 
 # Sets are groups of documents (files) which are processed together,
 # with links between them and some other shared elements, such as index

@@ -1,4 +1,4 @@
-# zxngdefmt/node.py
+# nextguidefmt/node.py
 
 # Nodes are pages in NextGuide.
 

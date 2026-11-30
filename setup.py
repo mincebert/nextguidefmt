@@ -12,7 +12,7 @@ from setuptools import setup, find_packages
 from codecs import open
 from os import path
 # To get the version number of the module
-import zxngdefmt
+import nextguidefmt
 
 here = path.abspath(path.dirname(__file__))
 
@@ -21,13 +21,13 @@ with open(path.join(here, 'README.md'), encoding='utf-8') as f:
     long_description = f.read()
 
 setup(
-    name='zxngdefmt',
-    version=zxngdefmt.__version__,
+    name='nextguidefmt',
+    version=nextguidefmt.__version__,
     description='Python ZX Spectrum Next NextGuide formatting utility',
     long_description=long_description,
     long_description_content_type='text/markdown',
     # Main URL
-    url='https://github.com/mincebert/zxngdefmt',
+    url='https://github.com/mincebert/nextguidefmt',
     author='Robert Franklin',
 
     # For a list of valid classifiers, see https://pypi.org/classifiers/
@@ -59,7 +59,7 @@ setup(
 
     # List additional URLs
     project_urls={
-        'Bug Reports': 'https://github.com/mincebert/zxngdefmt/issues',
-        'Source': 'https://github.com/mincebert/zxngdefmt',
+        'Bug Reports': 'https://github.com/mincebert/nextguidefmt/issues',
+        'Source': 'https://github.com/mincebert/nextguidefmt',
     },
 )

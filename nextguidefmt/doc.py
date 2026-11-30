@@ -1,4 +1,4 @@
-# zxngdefmt/doc.py
+# nextguidefmt/doc.py
 
 # Documents are NextGuide files containing one or more nodes.
 
